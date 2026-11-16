@@ -1,6 +1,6 @@
 # reproducr audit report
 
-- **Generated:** 2026-11-09 12:44
+- **Generated:** 2026-11-16 12:36
 - **R version:** 4.6.2
 - **Platform:** Linux 7.0.0-1019-azure
 - **Files scanned:** 1
@@ -19,11 +19,11 @@
 - **OK** `n_islands`
 - **OK** `species_means`
 - **OK** `island_counts`
-- **OK** `coefs`
-- **OK** `r_squared`
-- **OK** `adj_r_squared`
+- **OK** `coefs` -- Within tolerance (max |delta|: 9.09e-13)
+- **OK** `r_squared` -- Within tolerance (max |delta|: 1.11e-16)
+- **OK** `adj_r_squared` -- Within tolerance (max |delta|: 1.11e-16)
 - **OK** `rmse`
-- **OK** `cv_rmse_mean`
-- **OK** `f_statistic`
-- **OK** `p_value`
+- **OK** `cv_rmse_mean` -- Within tolerance (max |delta|: 5.68e-14)
+- **OK** `f_statistic` -- Within tolerance (max |delta|: 1.14e-13)
+- **OK** `p_value` -- Within tolerance (max |delta|: 2.4e-145)
 
